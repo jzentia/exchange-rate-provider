@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.infrastructure\\httpclients\\cnbapiclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|solutionrelative:exchangerate.infrastructure\\httpclients\\cnbapiclients.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|solutionrelative:exchangerate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|solutionrelative:exchangerate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.application\\dtos\\exchangeratedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|solutionrelative:exchangerate.application\\dtos\\exchangeratedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.application\\interfaces\\iexchangerateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|solutionrelative:exchangerate.application\\interfaces\\iexchangerateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.application\\services\\exchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EEA4639-5467-3C32-9C7F-B6E3B8AF975C}|ExchangeRate.Application\\ExchangeRate.Application.csproj|solutionrelative:exchangerate.application\\services\\exchangerateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.infrastructure\\models\\cnbresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|solutionrelative:exchangerate.infrastructure\\models\\cnbresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.infrastructure\\providers\\cnbexchangerateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61DD2ED9-269F-572B-C8DF-BC1851E4194E}|ExchangeRate.Infrastructure\\ExchangeRate.Infrastructure.csproj|solutionrelative:exchangerate.infrastructure\\providers\\cnbexchangerateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|c:\\users\\user\\desktop\\projects\\projects\\10_exchangerate\\exchange-rate-provider\\exchangerateproviderbackend\\exchangerate.api\\controllers\\exchangeratecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{625BA270-0B92-D8CE-EF87-5277DFE6B40F}|ExchangeRate.API\\ExchangeRate.API.csproj|solutionrelative:exchangerate.api\\controllers\\exchangeratecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\Program.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.API\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\Program.cs",
+              "RelativeToolTip": "ExchangeRate.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:40:36.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ExchangeRate.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\appsettings.json",
+              "RelativeToolTip": "ExchangeRate.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-29T05:39:27.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CnbAPIClients.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\httpclients\\CnbAPIClients.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Infrastructure\\httpclients\\CnbAPIClients.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\httpclients\\CnbAPIClients.cs",
+              "RelativeToolTip": "ExchangeRate.Infrastructure\\httpclients\\CnbAPIClients.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:40:07.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExchangeRateDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\dtos\\ExchangeRateDto.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Application\\dtos\\ExchangeRateDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\dtos\\ExchangeRateDto.cs",
+              "RelativeToolTip": "ExchangeRate.Application\\dtos\\ExchangeRateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:40:01.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IExchangeRateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\interfaces\\IExchangeRateProvider.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Application\\interfaces\\IExchangeRateProvider.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\interfaces\\IExchangeRateProvider.cs",
+              "RelativeToolTip": "ExchangeRate.Application\\interfaces\\IExchangeRateProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:39:59.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExchangeRateService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\services\\ExchangeRateService.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Application\\services\\ExchangeRateService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Application\\services\\ExchangeRateService.cs",
+              "RelativeToolTip": "ExchangeRate.Application\\services\\ExchangeRateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:39:57.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CnbResponse.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\models\\CnbResponse.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Infrastructure\\models\\CnbResponse.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\models\\CnbResponse.cs",
+              "RelativeToolTip": "ExchangeRate.Infrastructure\\models\\CnbResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:39:55.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CnbExchangeRateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\providers\\CnbExchangeRateProvider.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.Infrastructure\\providers\\CnbExchangeRateProvider.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.Infrastructure\\providers\\CnbExchangeRateProvider.cs",
+              "RelativeToolTip": "ExchangeRate.Infrastructure\\providers\\CnbExchangeRateProvider.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:37:54.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExchangeRateController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\Controllers\\ExchangeRateController.cs",
+              "RelativeDocumentMoniker": "ExchangeRate.API\\Controllers\\ExchangeRateController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Projects\\Projects\\10_ExchangeRate\\exchange-rate-provider\\ExchangeRateProviderBackend\\ExchangeRate.API\\Controllers\\ExchangeRateController.cs",
+              "RelativeToolTip": "ExchangeRate.API\\Controllers\\ExchangeRateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:40:04.228Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

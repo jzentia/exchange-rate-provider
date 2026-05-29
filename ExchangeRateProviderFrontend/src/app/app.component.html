@@ -1,0 +1,22 @@
+<div class="flex h-screen flex-col overflow-hidden">
+  <header class="border-b border-slate-200 bg-white shadow-sm">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
+      <div>
+        <p class="text-xs font-medium uppercase tracking-wider text-slate-500">
+          Exchange Rate Provider
+        </p>
+        <!-- <h1 class="text-lg font-semibold text-slate-900 sm:text-xl">
+          Czech National Bank Rates
+        </h1> -->
+      </div>
+    </div>
+  </header>
+
+  <main class="min-h-0 flex-1 overflow-hidden">
+    <router-outlet />
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">
+    Data sourced from CNB daily exchange rates
+  </footer>
+</div>

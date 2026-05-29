@@ -1,0 +1,6 @@
+@ExchangeRate.API_HostAddress = http://localhost:5055
+
+GET {{ExchangeRate.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

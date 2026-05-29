@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "ExchangeRate.API.Controllers.ExchangeRatesController",
+    "Method": "Get",
+    "RelativePath": "api/exchange-rates",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
